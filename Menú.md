@@ -1,1 +1,0 @@
-* [Inception](https://github.com/vinilos-miso/mobile/wiki/Inception)
