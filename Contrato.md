@@ -7,7 +7,7 @@
 | Carlos Javier Pita Amaya | [c.pita@uniandes.edu.co](mailto:c.pita@uniandes.edu.co)|
 | Franz Rogelez Carvajal | [f.rogelez@uniandes.edu.co](mailto:f.rogelez@uniandes.edu.co)|
 
-
+### Acuerdos
 Acción | Quién | Cuándo | Dónde
 -- | -- | -- | --
 Reuniones de trabajo | Todo el equipo | Lunes 7:00 pmJueves 7:00 pmViernes 7:00 pm [Opcional]Sábado 7:00 am | Zoom
@@ -20,3 +20,10 @@ Commit | Equipo de desarrollo | Siempre al trabajar sobre alguna rama hacer COMM
 Push | Equipo de desarrollo | Siempre al trabajar sobre alguna rama hacer PUSH con los COMMITS siempre realizando buenas pruebas antes de subir cambios a la rama | Repositorio Local
 Push Diario | Equipo de desarrollo | Siempre al trabajar sobre alguna rama feature hacer PUSH con los COMMITS del día sin importar si funciona el código para mantener siempre al día los cambios y así no tener perdidas o reprocesos, esto solo en las ramas feature que solo trabaja un desarrollador | Repositorio Local
 Push en ramas feature | Equipo de desarrollo | Cuando se termine de desarrollar una feature/HU, se debe hacer un commit con la palabra VERDE para que ejecuten los scripts de integración continua (front,back), los cuales validan que las pruebas unitarias se ejecuten bien y se hace merge a la rama develop. | Repositorio local y remoto
+
+### Metodología
+
+* Reuniones lunes, jueves y viernes 7pm
+* Sábados 7:00 am
+* Dividir cargas de trabajo de manera equitativa.
+
