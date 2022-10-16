@@ -1,5 +1,5 @@
 # Prototipo
-[Enlace a Figma](https://www.figma.com/file/giGMwqcxqxRjEgRSUCslFR/Aplicaciones-M%C3%B3viles?node-id=0%3A1)
+[Enlace a Figma](https://www.figma.com/proto/giGMwqcxqxRjEgRSUCslFR/Aplicaciones-M%C3%B3viles?node-id=1%3A2&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A2&show-proto-sidebar=1)
 
 # Backlog
 
