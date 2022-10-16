@@ -2,6 +2,7 @@
 * [Contrato](https://github.com/vinilos-miso/mobile/wiki/Contrato)
 --------------
 ### Actas
+* [13/10/2022](https://drive.google.com/file/d/1qWw1SGUQW03l7VyqlvdWGZ63SlBBakf3/view?usp=sharing)
 --------------
 ### Sprints
 * [Inception](Inception)
