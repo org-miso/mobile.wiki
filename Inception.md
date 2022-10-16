@@ -5,8 +5,8 @@
 
 Id | Nombre | Resumen | PHU | Responsable
 -- | -- | -- | -- | --
-[HU01](https://github.com/vinilos-miso/mobile/wiki/HU01) | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan |   |  
-[HU02](HU02) | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él |   |
+[HU01](https://github.com/vinilos-miso/mobile/wiki/HU01) | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan |   | Franz Rogelez (f.rogelez@uniandes.edu.co)
+[HU02](HU02) | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él |   | Franz Rogelez (f.rogelez@uniandes.edu.co)
 [HU03](HU03) | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan |   |[Wilber Palomino](https://github.com/wilberpal)
 [HU04](HU04) | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él |   |[Wilber Palomino](https://github.com/wilberpal)
 [HU05](https://github.com/vinilos-miso/mobile/wiki/HU05) | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese |  |  [Javier Pita](https://github.com/javierpita17)
