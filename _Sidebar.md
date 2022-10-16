@@ -1,6 +1,8 @@
 ### Documentación
 * [Contrato](https://github.com/vinilos-miso/mobile/wiki/Contrato)
 --------------
+### Actas
+--------------
 ### Sprints
 * [Inception](Inception)
 * [Sprint 1](https://github.com/vinilos-miso/mobile/wiki/Sprint-1)
