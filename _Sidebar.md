@@ -3,6 +3,7 @@
 --------------
 ### Actas
 * [13/10/2022](https://drive.google.com/file/d/1qWw1SGUQW03l7VyqlvdWGZ63SlBBakf3/view?usp=sharing)
+* [17/10/2022](https://drive.google.com/file/d/1GN-JGv8hYelq_6ClVoGOEKfeu7DWswiU/view?usp=sharing)
 --------------
 ### Sprints
 * [Inception](Inception)
