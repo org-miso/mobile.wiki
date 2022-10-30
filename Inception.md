@@ -14,4 +14,9 @@ Id | Nombre | Resumen | PHU | Responsable
 [HU07](https://github.com/vinilos-miso/mobile/wiki/HU07) | Crear un álbum | Como coleccionista quiero agregar un álbum al listado |5|  [Jhonnathan Albarracin](https://github.com/j-albarracin-uniandes)
 [HU08](https://github.com/vinilos-miso/mobile/wiki/HU08) | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo |5|  [Jhonnathan Albarracin](https://github.com/j-albarracin-uniandes)
 
+# Retrospectiva
+
+![image](https://user-images.githubusercontent.com/3527273/198859357-4c64ffb7-9874-41f2-be40-1bf820b0481e.png)
+
+![image](https://user-images.githubusercontent.com/3527273/198859373-d5715d85-898b-4ba1-9c9b-5f5e8c4ed75a.png)
 
