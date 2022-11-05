@@ -5,7 +5,8 @@
 ### 1.1  Nombre de la Aplicación: 
 Vinilos
 ### 1.2  **Versión Móvil:**
- 1.1
+    * Versión Front de la App: 1.1
+    * Versión mínima de Android: Lollipop
 ### 1.3  Descripción: 
 
  
