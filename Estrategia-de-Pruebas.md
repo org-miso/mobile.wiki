@@ -106,3 +106,11 @@ Se cuenta con 400 USD, distribuidos de la siguiente manera:
    *  Pruebas funcionales positivas de caja negra.
 
 
+## 2.5. Distribución de Esfuerzo:
+
+Para este Sprint 1 se hará uso de la distribución de esfuerzos tipo Pirámide de Alister Scott, sin embargo, por el tiempo necesario para poder cumplir a cabalidad con dicha distribución se acota esta, enfocándonos en las pruebas automatizadas de AP
+
+Dado que el trabajo se asignó a nivel de componentes funcionales para cada desarrollador y considerando que los componentes a evaluar tienen una funcionalidad similar y no requieren recursos extra a la hora de ser probados se plantea dividir los recursos en 4, dado partes equitativas a que cada desarrollador realice las mismas tareas en el mismo margen de tiempo, pero con diferentes componentes.
+
+## 2.6. Distribución de Esfuerzo:
+
