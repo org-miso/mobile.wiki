@@ -103,7 +103,7 @@ Se cuenta con 400 USD, distribuidos de la siguiente manera:
 
 * Niveles:
 
-   *  Pruebas funcionales positivas de caja negra.
+   *  prueba de GUI, UI, o interfaz de usuario para validar el comportamiento de la interfaz.
 
 
 ## 2.5. Distribución de Esfuerzo:
