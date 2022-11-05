@@ -112,5 +112,15 @@ Para este Sprint 1 se hará uso de la distribución de esfuerzos tipo Pirámide 
 
 Dado que el trabajo se asignó a nivel de componentes funcionales para cada desarrollador y considerando que los componentes a evaluar tienen una funcionalidad similar y no requieren recursos extra a la hora de ser probados se plantea dividir los recursos en 4, dado partes equitativas a que cada desarrollador realice las mismas tareas en el mismo margen de tiempo, pero con diferentes componentes.
 
-## 2.6. Distribución de Esfuerzo:
+## 2.6. Pros y contras de herramientas utilizadas
+
+## 2.6.1 Pros y contras de Expresso
+
+Pros
+
+1. Es el framework open oficial source propuesto por Google 
+2. Es fácil de aprender
+3. Es soportada por el API level 8 (Froyo en adelante)
+
+Contras:
 
