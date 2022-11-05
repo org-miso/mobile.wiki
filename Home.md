@@ -1,5 +1,7 @@
 ### Documentación
 * [Contrato](https://github.com/vinilos-miso/mobile/wiki/Contrato)
+* [Arquitectura](https://github.com/vinilos-miso/mobile/wiki/Arquitectura)
+* [Estrategia de Pruebas](https://github.com/vinilos-miso/mobile/wiki/estrategiaPruebas)
 --------------
 ### Sprints
 * [Inception](https://github.com/vinilos-miso/mobile/wiki/Inception)
