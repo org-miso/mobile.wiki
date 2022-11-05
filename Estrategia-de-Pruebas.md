@@ -119,7 +119,7 @@ Dado que el trabajo se asignó a nivel de componentes funcionales para cada desa
 
 _Pros_
 
-1. Es el framework open oficial source propuesto por Google 
+1. Es el framework open source oficial propuesto por Google 
 2. Es fácil de aprender
 3. Es soportada por el API level 8 (Froyo en adelante)
 
