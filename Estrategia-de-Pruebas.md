@@ -116,12 +116,12 @@ Dado que el trabajo se asignó a nivel de componentes funcionales para cada desa
 
 ## 2.6.1 Pros y contras de Expresso
 
-Pros
+_Pros_
 
 1. Es el framework open oficial source propuesto por Google 
 2. Es fácil de aprender
 3. Es soportada por el API level 8 (Froyo en adelante)
 
-Contras:
+_Contras:_
 
 No Aplica
