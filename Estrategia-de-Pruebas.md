@@ -21,6 +21,7 @@ Vinilos
 
 ### 1.6 Diagrama de Contexto:
 
+![image](https://user-images.githubusercontent.com/98791998/200143924-01ddd58d-dd0d-4f46-928c-56cb5e25559b.png)
 
 ### 1.7 Modelo de datos:
 
