@@ -11,9 +11,9 @@ Vinilos
  
 ### 1.4 Funcionalidades Core:
 
-* HU1 Consultar catálogo de álbumes
-* HU3 Consultar listado de artistas
-* HU7 Crear álbumes
+* HU01 Consultar catálogo de álbumes
+* HU03 Consultar listado de artistas
+* HU07 Crear álbumes
 
 ### 1.5 Diagrama de Arquitectura:
 
@@ -29,4 +29,19 @@ A continuación se presenta el modelo de datos pata las historias de usuario a p
 
 ### 1.8 Modelo GUI:
 
-El modelo GUI fue construido como una de las primeras tareas 
+El modelo GUI se encuentra  en el siguiente enlace público de Figma:
+
+https://www.figma.com/file/giGMwqcxqxRjEgRSUCslFR/Aplicaciones-M%C3%B3viles?node-id=1%3A2
+
+1.8.1 : HU01 Consultar catálogo de álbumes:
+
+![image](https://user-images.githubusercontent.com/98791998/200142242-52513b36-b505-459e-be79-9038866a01c2.png)
+
+1.8.2 : HU03 Consultar listado de artistas
+
+![image](https://user-images.githubusercontent.com/98791998/200142293-f049d846-027b-425e-ba4d-4dcd0d2d0e60.png)
+
+1.8.3 : HU07 Crear álbumes
+
+![image](https://user-images.githubusercontent.com/98791998/200142316-5113e0f8-7e8b-470b-95cf-6775484ac71a.png)
+
