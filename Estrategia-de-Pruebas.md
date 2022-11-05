@@ -46,3 +46,27 @@ https://www.figma.com/file/giGMwqcxqxRjEgRSUCslFR/Aplicaciones-M%C3%B3viles?node
 
 ![image](https://user-images.githubusercontent.com/98791998/200142316-5113e0f8-7e8b-470b-95cf-6775484ac71a.png)
 
+## 2. Contexto de la estrategia de Pruebas:
+
+### 2.1. Objetivos
+
+El enfoque que se dará a las pruebas está centrado en pruebas E2E.
+
+* Enfocarnos en pruebas E2E con la herramienta Expresso
+
+## 2.2. Duración de la iteración de pruebas
+
+Las pruebas se realizaran durante las semana 4 correspondiente al Sprint 1 de desarrollo.
+
+Se estima un total de 30 horas/hombre para la elaboración de las pruebas E2E con Expresso.
+
+## 2.3. Presupuesto de pruebas
+
+| Estrategia de pruebas |
+
+
+
+
+
+
+
