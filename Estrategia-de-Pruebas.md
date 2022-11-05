@@ -60,13 +60,34 @@ Las pruebas se realizaran durante las semana 4 correspondiente al Sprint 1 de de
 
 Se estima un total de 30 horas/hombre para la elaboración de las pruebas E2E con Expresso.
 
+Dato | Valor
+-- | --
+Estrategia de pruebas| 3 horas
+Escenarios de pruebas | 2 horas
+Configuración ambiente para pruebas | 2 horas
+Ejecución de pruebas| 20 horas
+Documentación| 3 horas
+
 ## 2.3. Presupuesto de pruebas
 
-| Estrategia de pruebas |
+## 2.3.1 Recursos Humanos
 
+El grupo de pruebas se encuentra conformado por:
 
+* Un ingeniero de pruebas senior, que se encargarán diseñar y ejecutar las pruebas E2E para las HU seleccionadas para el Sprint 1 (10 Horas).
+* Un ingeniero de pruebas senior, que se encargarán diseñar y ejecutar las pruebas E2E para las HU seleccionadas para el Sprint 1 (10 Horas).
+* Un ingeniero de sistemas senior, que se encargara de ejecutar las pruebas en un dispositivo móvil Android físico(5 Horas).
+* Un ingeniero de sistemas senior, que se encargara de documentar las pruebas realizadas por los dos ingenieros de pruebas(5 Horas).
 
+## 2.3.2 Recursos Computacionales
 
+Cada ingeniero cuenta con un equipo dedicado para realizar sus respectivas pruebas con unas capacidades apropiadas para ejecutar Android Studio y un emulador, adicionalmente un dispositivo Android físico para realizar las pruebas en dicho dispositivo.
 
+## 2.3.3 Recursos Computacionales
+
+Se cuenta con 400 USD, distribuidos de la siguiente manera:
+
+* 300 USD para contratar las 30 Horas de los ingenieros de pruebas Senior.
+* 100 USD para contratar las 30 Horas de los ingenieros de pruebas Senior.
 
 
