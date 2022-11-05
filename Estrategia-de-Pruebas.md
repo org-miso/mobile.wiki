@@ -91,3 +91,18 @@ Se cuenta con 400 USD, distribuidos de la siguiente manera:
 * 100 USD para contratar las 30 Horas de los ingenieros de pruebas Senior.
 
 
+## 2.4. TNT (Técnicas, Niveles y Tipos) de pruebas:
+
+* Técnicas:
+
+   *  Las pruebas serán automatizadas usando Expresso.
+
+* Niveles:
+
+   *  Pruebas de GUI.
+
+* Niveles:
+
+   *  Pruebas funcionales positivas de caja negra.
+
+
