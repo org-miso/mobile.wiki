@@ -18,6 +18,9 @@ Vinilos
 
 ### 1.5 Diagrama de Arquitectura:
 
+### 1.5.1 Diagrama de Paquetes:
+
+![image](https://user-images.githubusercontent.com/98791998/200184773-0c27367a-4931-4261-b260-99762f878673.png)
 
 ### 1.6 Diagrama de Contexto:
 
