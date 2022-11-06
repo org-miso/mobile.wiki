@@ -53,13 +53,13 @@ https://www.figma.com/file/giGMwqcxqxRjEgRSUCslFR/Aplicaciones-M%C3%B3viles?node
 
 El enfoque que se dará a las pruebas está centrado en pruebas E2E.
 
-* Enfocarnos en pruebas E2E con la herramienta Expresso
+* Enfocarnos en pruebas E2E con la herramienta Espresso
 
 ## 2.2. Duración de la iteración de pruebas
 
 Las pruebas se realizaran durante las semana 4 correspondiente al Sprint 1 de desarrollo.
 
-Se estima un total de 30 horas/hombre para la elaboración de las pruebas E2E con Expresso.
+Se estima un total de 30 horas/hombre para la elaboración de las pruebas E2E con Espresso.
 
 Dato | Valor
 -- | --
@@ -96,7 +96,7 @@ Se cuenta con 400 USD, distribuidos de la siguiente manera:
 
 * Técnicas:
 
-   *  Las pruebas serán automatizadas usando Expresso.
+   *  Las pruebas serán automatizadas usando Espresso.
 
 * Niveles:
 
@@ -115,7 +115,7 @@ Dado que el trabajo se asignó a nivel de componentes funcionales para cada desa
 
 ## 2.6. Pros y contras de herramientas utilizadas
 
-## 2.6.1 Pros y contras de Expresso
+## 2.6.1 Pros y contras de Espresso
 
 _Pros_
 
