@@ -47,8 +47,13 @@ El LOG de la ejecución de las  pruebas se muestran como la siguiente imagen:
 
 ![image](https://user-images.githubusercontent.com/98791998/200214719-db5a9d54-732f-4244-a4b7-c5819911d261.png)
 
+# Reportes Ejecución de Pruebas
+
 ## Reporte de ejecución de pruebas HU01: Consultar catálogo de álbumes
 
 ![image](https://user-images.githubusercontent.com/98791998/200215656-21d8594f-9271-4391-ae12-3955a0c38f53.png)
 
+## Reporte de ejecución de pruebas HU02: Consultar la información detallada de un álbum
+
+## Reporte de ejecución de pruebas HU03: Consultar el listado de artistas
 
