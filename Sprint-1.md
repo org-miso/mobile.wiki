@@ -8,7 +8,7 @@ Id | Nombre | Resumen | PHU | Responsable
 [HU03](HU03) | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan |3|[Wilber Palomino](mailto:w.palomino@uniandes.edu.co)
 
 ## APK de la aplicación
-[Descargar Apk]()
+[Descargar Apk](https://drive.google.com/file/d/1n9AIXEpRaNjl93SY3e49ySngVNgG3YgE/view?usp=share_link )
 
 ## Arquitectura del sistema
 
