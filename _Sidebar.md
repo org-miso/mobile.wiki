@@ -1,6 +1,6 @@
 ### Documentación
 * [Contrato](https://github.com/vinilos-miso/mobile/wiki/Contrato)
-* [Arquitectura](https://drive.google.com/file/d/1AIEf4sNdiR4zqP9pAMwt7Niv7oDh0qko/view?usp=share_link)
+* [Arquitectura](https://github.com/org-miso/mobile/files/9948141/Vision.de.arquitectura._Vinilos.pdf)
 * [Estrategia de Pruebas](https://github.com/vinilos-miso/mobile/wiki/Estrategia-de-Pruebas)
 --------------
 ### Actas
