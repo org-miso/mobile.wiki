@@ -18,3 +18,18 @@ https://github.com/org-miso/mobile/wiki/Estrategia-de-Pruebas
 ## Escenarios de Pruebas
 
 
+## Instrucciones Ejecución de Pruebas
+
+* De acuerdo a la documentación de Google, se debe de seguir las siguientes recomendaciones:
+
+Cómo configurar el entorno de prueba
+Para evitar la fragilidad, recomendamos desactivar las animaciones del sistema en los dispositivos virtuales o físicos utilizados para las pruebas. En el dispositivo, en Configuración > Opciones para desarrolladores, desactiva las siguientes 3 configuraciones:
+
+* Escala de animación de ventana
+* Escala de animación de transición
+* Escala de duración de animador
+
+Referencia: https://developer.android.com/training/testing/espresso/setup?hl=es-419
+
+
+
