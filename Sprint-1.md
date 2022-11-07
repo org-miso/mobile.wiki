@@ -11,8 +11,7 @@ Id | Nombre | Resumen | PHU | Responsable
 [Descargar Apk](https://drive.google.com/file/d/1n9AIXEpRaNjl93SY3e49ySngVNgG3YgE/view?usp=share_link )
 
 ## Arquitectura del sistema
-
-https://drive.google.com/file/d/1AIEf4sNdiR4zqP9pAMwt7Niv7oDh0qko/view?usp=share_link
+[Visión de arquitectura Vinilos.pdf](https://github.com/org-miso/mobile/files/9948141/Vision.de.arquitectura._Vinilos.pdf)
 
 ## Estrategia de Pruebas
 
