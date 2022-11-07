@@ -52,13 +52,28 @@ El LOG de la ejecución de las  pruebas se muestran como la siguiente imagen:
 
 ## Reporte de ejecución de pruebas HU01: Consultar catálogo de álbumes
 
+* TEST001: Validar que la App ingrese al Activity de Consultar Álbumes
+* TEST002: Validar que la App muestra una lista con los Álbumes
+
 ![image](https://user-images.githubusercontent.com/98791998/200215656-21d8594f-9271-4391-ae12-3955a0c38f53.png)
 
 ## Reporte de ejecución de pruebas HU02: Consultar la información detallada de un álbum
+
+* TEST003: Validar que al App ingresa al Activity de la información detallada del primer álbum de la lista de Álbumes
+* TEST004: Validar que el App muestra el detalle de un álbum con todos sus campos
 
 ![image](https://user-images.githubusercontent.com/98791998/200226806-2d5f2454-29f7-4995-877a-e2b316ee8e23.png)
 
 ![image](https://user-images.githubusercontent.com/98791998/200226955-9cfca1ae-8e41-4172-b28f-d4a496906633.png)
 
 ## Reporte de ejecución de pruebas HU03: Consultar el listado de artistas
+
+* TEST005: Validar que el álbum ingresa al Activity de Consultar artistas
+* TEST006: Validar que la App muestra una lista con los Álbumes
+
+![image](https://user-images.githubusercontent.com/98791998/200227308-8d1d9675-8069-4b1b-b39f-024cf5f09820.png)
+
+![image](https://user-images.githubusercontent.com/98791998/200227385-3a72cd27-5796-4fd8-b621-6650ae2fe0af.png)
+
+
 
