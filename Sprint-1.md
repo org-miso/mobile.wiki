@@ -12,7 +12,7 @@ Id | Nombre | Resumen | PHU | Responsable
 
 ## Arquitectura del sistema
 
-https://github.com/org-miso/mobile/wiki/Arquitectura
+https://drive.google.com/file/d/1AIEf4sNdiR4zqP9pAMwt7Niv7oDh0qko/view?usp=share_link
 
 ## Estrategia de Pruebas
 
