@@ -2,6 +2,7 @@
 * [Contrato](https://github.com/vinilos-miso/mobile/wiki/Contrato)
 * [Arquitectura](https://github.com/org-miso/mobile/files/9948141/Vision.de.arquitectura._Vinilos.pdf)
 * [Estrategia de Pruebas](https://github.com/vinilos-miso/mobile/wiki/Estrategia-de-Pruebas)
+* [Pruebas Exploratorias](https://github.com/org-miso/mobile/files/9948138/Escenarios.de.Pruebas.xlsx)
 --------------
 ### Actas
 * [13/10/2022](https://drive.google.com/file/d/1qWw1SGUQW03l7VyqlvdWGZ63SlBBakf3/view?usp=sharing)
