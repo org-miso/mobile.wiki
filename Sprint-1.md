@@ -7,6 +7,9 @@ Id | Nombre | Resumen | PHU | Responsable
 [HU02](HU02) | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él |5| [Franz Rogelez](mailto:f.rogelez@uniandes.edu.co)
 [HU03](HU03) | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan |3|[Wilber Palomino](mailto:w.palomino@uniandes.edu.co)
 
+## APK de la aplicación
+[Descargar Apk]()
+
 ## Arquitectura del sistema
 
 https://github.com/org-miso/mobile/wiki/Arquitectura
