@@ -56,5 +56,9 @@ El LOG de la ejecución de las  pruebas se muestran como la siguiente imagen:
 
 ## Reporte de ejecución de pruebas HU02: Consultar la información detallada de un álbum
 
+![image](https://user-images.githubusercontent.com/98791998/200226806-2d5f2454-29f7-4995-877a-e2b316ee8e23.png)
+
+![image](https://user-images.githubusercontent.com/98791998/200226955-9cfca1ae-8e41-4172-b28f-d4a496906633.png)
+
 ## Reporte de ejecución de pruebas HU03: Consultar el listado de artistas
 
