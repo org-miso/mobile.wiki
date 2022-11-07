@@ -31,5 +31,12 @@ Para evitar la fragilidad, recomendamos desactivar las animaciones del sistema e
 
 Referencia: https://developer.android.com/training/testing/espresso/setup?hl=es-419
 
+Las pruebas se encuentran en la carpeta de tests del proyecto como se muestra en la siguiente imagen:
 
+![image](https://user-images.githubusercontent.com/98791998/200214443-a1d9ebf8-76ff-45f1-8006-883b56979d2d.png)
+
+
+Para ejecutar las pruebas debe dar click derecho en el archivo AlbumActivityTests y luego click en la opción "Run 'AlbumActivityTest'"
+
+![image](https://user-images.githubusercontent.com/98791998/200214568-f4444078-d6e0-43a9-8415-efb4c4fe5fe7.png)
 
