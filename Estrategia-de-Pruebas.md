@@ -23,6 +23,10 @@ Vinilos
 
 ![image](https://user-images.githubusercontent.com/98791998/200184773-0c27367a-4931-4261-b260-99762f878673.png)
 
+### 1.5.1 Diagrama de Componentes:
+
+![image](https://user-images.githubusercontent.com/98791998/200224640-dd4e51cc-8019-447f-b6d5-8803f1300660.png)
+
 ### 1.6 Diagrama de Contexto:
 
 ![image](https://user-images.githubusercontent.com/98791998/200143924-01ddd58d-dd0d-4f46-928c-56cb5e25559b.png)
