@@ -40,3 +40,7 @@ Para ejecutar las pruebas debe dar click derecho en el archivo AlbumActivityTest
 
 ![image](https://user-images.githubusercontent.com/98791998/200214568-f4444078-d6e0-43a9-8415-efb4c4fe5fe7.png)
 
+El LOG de la ejecución de las  pruebas se muestran como la siguiente imagen:
+
+![image](https://user-images.githubusercontent.com/98791998/200214719-db5a9d54-732f-4244-a4b7-c5819911d261.png)
+
