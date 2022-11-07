@@ -16,7 +16,8 @@ Id | Nombre | Resumen | PHU | Responsable
 
 # Retrospectiva
 
-![image](https://user-images.githubusercontent.com/3527273/198859357-4c64ffb7-9874-41f2-be40-1bf820b0481e.png)
+![image](https://user-images.githubusercontent.com/3527273/200217152-aa8de8fb-cb1f-41e4-8c48-c38c6330a27c.png)
 
-![image](https://user-images.githubusercontent.com/3527273/198859373-d5715d85-898b-4ba1-9c9b-5f5e8c4ed75a.png)
+![image](https://user-images.githubusercontent.com/3527273/200217203-9dded0d7-ef74-4d3b-b62d-75673a04f066.png)
+
 
