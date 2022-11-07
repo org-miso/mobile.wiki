@@ -13,8 +13,9 @@ Vinilos
 ### 1.4 Funcionalidades Core:
 
 * HU01 Consultar catálogo de álbumes
+* HU02 Consultar la información detallada de un álbum
 * HU03 Consultar listado de artistas
-* HU07 Crear álbumes
+
 
 ### 1.5 Diagrama de Arquitectura:
 
@@ -42,13 +43,14 @@ https://www.figma.com/file/giGMwqcxqxRjEgRSUCslFR/Aplicaciones-M%C3%B3viles?node
 
 ![image](https://user-images.githubusercontent.com/98791998/200142242-52513b36-b505-459e-be79-9038866a01c2.png)
 
-1.8.2 : HU03 Consultar listado de artistas
+1.8.2 : HU02 Consultar la información detallada de un álbum:
+
+![image](https://user-images.githubusercontent.com/98791998/200209554-9230a5c3-25a3-4cce-aef5-82973143b257.png)
+
+1.8.3 : HU03 Consultar listado de artistas
 
 ![image](https://user-images.githubusercontent.com/98791998/200142293-f049d846-027b-425e-ba4d-4dcd0d2d0e60.png)
 
-1.8.3 : HU07 Crear álbumes
-
-![image](https://user-images.githubusercontent.com/98791998/200142316-5113e0f8-7e8b-470b-95cf-6775484ac71a.png)
 
 ## 2. Contexto de la estrategia de Pruebas:
 
