@@ -20,6 +20,8 @@ https://github.com/org-miso/mobile/wiki/Estrategia-de-Pruebas
 
 ## Escenarios de Pruebas
 
+## Pruebas Exploratorias
+[Escenarios de Pruebas.xlsx](https://github.com/org-miso/mobile/files/9948138/Escenarios.de.Pruebas.xlsx)
 
 ## Instrucciones Ejecución de Pruebas
 
