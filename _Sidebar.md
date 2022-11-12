@@ -9,6 +9,7 @@
 ### Sprints
 #### Sprint 1
 * [Entrega](https://github.com/vinilos-miso/mobile/wiki/Sprint-1)
+* [Actas](https://github.com/org-miso/mobile/wiki/Actas-Sprint-1)
 * [Estrategia de Pruebas](https://github.com/org-miso/mobile/wiki/Estrategia-de-Pruebas)
 * [Arquitectura](https://github.com/org-miso/mobile/files/9948141/Vision.de.arquitectura._Vinilos.pdf)
 * [Escenarios de Pruebas.xlsx](https://github.com/org-miso/mobile/files/9948138/Escenarios.de.Pruebas.xlsx)
