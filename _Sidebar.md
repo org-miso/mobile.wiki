@@ -1,5 +1,6 @@
 ### Documentación
 * [Contrato](https://github.com/vinilos-miso/mobile/wiki/Contrato)
+* [Inception](Inception)
 --------------
 ### Actas
 * [13/10/2022](https://drive.google.com/file/d/1qWw1SGUQW03l7VyqlvdWGZ63SlBBakf3/view?usp=sharing)
@@ -8,8 +9,15 @@
 * [31/10/2022](https://drive.google.com/file/d/1wh3Df52e-0T_SVXW8LkPwPbyCi5k_izB/view?usp=share_link)
 --------------
 ### Sprints
-* [Inception](Inception)
-* [Sprint 1](https://github.com/vinilos-miso/mobile/wiki/Sprint-1)
+#### Sprint 1
+* [Entrega](https://github.com/vinilos-miso/mobile/wiki/Sprint-1)
+* [Estrategia de Pruebas](https://github.com/org-miso/mobile/wiki/Estrategia-de-Pruebas)
+* [Arquitectura](https://github.com/org-miso/mobile/files/9948141/Vision.de.arquitectura._Vinilos.pdf)
+* [Escenarios de Pruebas.xlsx](https://github.com/org-miso/mobile/files/9948138/Escenarios.de.Pruebas.xlsx)
+
+#### Sprint 2
 * [Sprint 2](https://github.com/vinilos-miso/mobile/wiki/Sprint-2)
+
+#### Sprint 2
 * [Sprint 3](https://github.com/vinilos-miso/mobile/wiki/Sprint-3)
 --------------
