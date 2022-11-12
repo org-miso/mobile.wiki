@@ -16,7 +16,7 @@
 * [Escenarios de Pruebas.xlsx](https://github.com/org-miso/mobile/files/9948138/Escenarios.de.Pruebas.xlsx)
 
 #### Sprint 2
-* [Sprint 2](https://github.com/vinilos-miso/mobile/wiki/Sprint-2)
+* [Entrega](https://github.com/vinilos-miso/mobile/wiki/Sprint-2)
 
 #### Sprint 2
 * [Sprint 3](https://github.com/vinilos-miso/mobile/wiki/Sprint-3)
