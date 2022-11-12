@@ -22,5 +22,5 @@
 * [Escenarios de Pruebas](https://github.com/org-miso/mobile/wiki/Escenarios-de-Pruebas-2)
 
 #### Sprint 3
-* [Sprint 3](https://github.com/vinilos-miso/mobile/wiki/Sprint-3)
+
 --------------
