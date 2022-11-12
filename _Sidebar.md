@@ -16,6 +16,7 @@
 
 #### Sprint 2
 * [Entrega](https://github.com/vinilos-miso/mobile/wiki/Sprint-2)
+* [Actas](https://github.com/org-miso/mobile/wiki/Actas-Sprint-2)
 * [Estrategia de Pruebas](https://github.com/org-miso/mobile/wiki/Estrategia-de-Pruebas-2)
 * [Arquitectura](https://github.com/org-miso/mobile/wiki/Arquitectura-2)
 * [Escenarios de Pruebas](https://github.com/org-miso/mobile/wiki/Escenarios-de-Pruebas-2)
