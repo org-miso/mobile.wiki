@@ -25,6 +25,7 @@
 * [Pruebas de la aplicación](https://github.com/vinilos-miso/mobile/wiki/Sprint-2)
 * [Burndown Chart](https://github.com/org-miso/mobile/wiki/Burndown-chart-sprint-1)
 * [Micro Optimizaciones](https://github.com/org-miso/mobile/wiki/Micro-Optimizaciones-Sprint-1)
+* [Reporte de Perfilamiento](https://github.com/org-miso/mobile/wiki/Reporte-de-Perfilamiento-Sprint-2)
 
 #### Sprint 3
 
