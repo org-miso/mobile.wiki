@@ -57,6 +57,13 @@ https://www.figma.com/file/giGMwqcxqxRjEgRSUCslFR/Aplicaciones-M%C3%B3viles?node
 
 ![image](https://user-images.githubusercontent.com/98791998/200142293-f049d846-027b-425e-ba4d-4dcd0d2d0e60.png)
 
+1.8.4 : HU07 Crear un álbum
+
+![image](https://user-images.githubusercontent.com/98791998/201725468-72a0ab44-c4ee-41c9-8a04-1086e3ca66fb.png)
+
+1.8.5 : HU08 Asociar tracks con un álbum
+
+![image](https://user-images.githubusercontent.com/98791998/201725614-5a294de2-b55a-4759-b146-de9ef86f3444.png)
 
 ## 2. Contexto de la estrategia de Pruebas:
 
