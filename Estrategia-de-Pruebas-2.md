@@ -37,7 +37,7 @@ Vinilos
 
 A continuación se presenta el modelo de datos pata las historias de usuario a probar.
 
-![image](https://user-images.githubusercontent.com/98791998/200142055-4751c181-b06f-4a89-9bdc-e54849628a6f.png)
+![image](https://user-images.githubusercontent.com/98791998/201721409-16631b24-dc91-440d-b330-5917167f86cf.png)
 
 ### 1.8 Modelo GUI:
 
