@@ -23,7 +23,7 @@ Vinilos
 
 ### 1.5.1 Diagrama de Paquetes:
 
-![image](https://user-images.githubusercontent.com/98791998/200184773-0c27367a-4931-4261-b260-99762f878673.png)
+![Diagrama de Paquetes 2](https://user-images.githubusercontent.com/98791998/201724457-6d7da525-0955-42f0-9bb5-0e5d19c44566.png)
 
 ### 1.5.1 Diagrama de Componentes:
 
