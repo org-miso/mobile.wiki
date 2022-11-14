@@ -15,6 +15,8 @@ Vinilos
 * HU01 Consultar catálogo de álbumes
 * HU02 Consultar la información detallada de un álbum
 * HU03 Consultar listado de artistas
+* HU07 Crear un álbum
+* HU08 Asociar tracks con un álbum
 
 
 ### 1.5 Diagrama de Arquitectura:
