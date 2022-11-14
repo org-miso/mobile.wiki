@@ -1,4 +1,4 @@
-# Estrategia de Pruebas Sprint 1
+# Estrategia de Pruebas Sprint 2
 
 ## 1. Aplicación bajo Pruebas:
 
@@ -75,7 +75,7 @@ El enfoque que se dará a las pruebas está centrado en pruebas E2E.
 
 ## 2.2. Duración de la iteración de pruebas
 
-Las pruebas se realizaran durante las semana 4 correspondiente al Sprint 1 de desarrollo.
+Las pruebas se realizaran durante las semana 6 correspondiente al Sprint 2 de desarrollo.
 
 Se estima un total de 30 horas/hombre para la elaboración de las pruebas E2E con Espresso.
 
@@ -93,8 +93,8 @@ Documentación| 3 horas
 
 El grupo de pruebas se encuentra conformado por:
 
-* Un ingeniero de pruebas senior, que se encargarán diseñar y ejecutar las pruebas E2E para las HU seleccionadas para el Sprint 1 (10 Horas).
-* Un ingeniero de pruebas senior, que se encargarán diseñar y ejecutar las pruebas E2E para las HU seleccionadas para el Sprint 1 (10 Horas).
+* Un ingeniero de pruebas senior, que se encargarán diseñar y ejecutar las pruebas E2E para las HU seleccionadas para el Sprint 2 (10 Horas).
+* Un ingeniero de pruebas senior, que se encargarán diseñar y ejecutar las pruebas E2E para las HU seleccionadas para el Sprint 2 (10 Horas).
 * Un ingeniero de sistemas senior, que se encargara de ejecutar las pruebas en un dispositivo móvil Android físico(5 Horas).
 * Un ingeniero de sistemas senior, que se encargara de documentar las pruebas realizadas por los dos ingenieros de pruebas(5 Horas).
 
@@ -127,7 +127,7 @@ Se cuenta con 400 USD, distribuidos de la siguiente manera:
 
 ## 2.5. Distribución de Esfuerzo:
 
-Para este Sprint 1 se hará uso de la distribución de esfuerzos tipo Pirámide de Alister Scott, sin embargo, por el tiempo necesario para poder cumplir a cabalidad con dicha distribución se acota esta, enfocándonos en las pruebas automatizadas de AP
+Para este Sprint 2 se hará uso de la distribución de esfuerzos tipo Pirámide de Alister Scott, sin embargo, por el tiempo necesario para poder cumplir a cabalidad con dicha distribución se acota esta, enfocándonos en las pruebas automatizadas de AP
 
 Dado que el trabajo se asignó a nivel de componentes funcionales para cada desarrollador y considerando que los componentes a evaluar tienen una funcionalidad similar y no requieren recursos extra a la hora de ser probados se plantea dividir los recursos en 4, dado partes equitativas a que cada desarrollador realice las mismas tareas en el mismo margen de tiempo, pero con diferentes componentes.
 
