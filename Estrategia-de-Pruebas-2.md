@@ -45,17 +45,7 @@ El modelo GUI se encuentra  en el siguiente enlace público de Figma:
 
 https://www.figma.com/file/giGMwqcxqxRjEgRSUCslFR/Aplicaciones-M%C3%B3viles?node-id=1%3A2
 
-1.8.1 : HU01 Consultar catálogo de álbumes:
-
-![image](https://user-images.githubusercontent.com/98791998/200142242-52513b36-b505-459e-be79-9038866a01c2.png)
-
-1.8.2 : HU02 Consultar la información detallada de un álbum:
-
-![image](https://user-images.githubusercontent.com/98791998/200209554-9230a5c3-25a3-4cce-aef5-82973143b257.png)
-
-1.8.3 : HU03 Consultar listado de artistas
-
-![image](https://user-images.githubusercontent.com/98791998/200142293-f049d846-027b-425e-ba4d-4dcd0d2d0e60.png)
+![image](https://user-images.githubusercontent.com/98791998/201752334-ce9b826f-0996-4a43-ad69-fd69ca3058bb.png)
 
 1.8.4 : HU07 Crear un álbum
 
