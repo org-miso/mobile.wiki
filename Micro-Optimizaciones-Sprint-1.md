@@ -1,1 +1,0 @@
-Micro Optimizaciones Sprint 1
