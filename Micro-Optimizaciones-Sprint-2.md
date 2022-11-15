@@ -16,3 +16,8 @@ Para realizar las micro optimizaciones, se utilizó la herramienta de análisis 
 # 
 ![image](https://user-images.githubusercontent.com/98791998/201991223-76fe91ac-dc32-42cf-b6e9-2724874dc96e.png)
 
+* Eliminar parentesis innecesarios en llamados de expresiones lambas
+
+![image](https://user-images.githubusercontent.com/98791998/201992624-4f15d44a-6c0e-4c61-8a36-000118c985e7.png)
+
+
