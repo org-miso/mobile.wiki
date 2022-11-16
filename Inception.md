@@ -20,7 +20,7 @@ Id | Nombre | Resumen | PHU | Responsable
 
 * Se realizó reunión de planning poker grupal, y con ayuda de la herramienta en línea https://play.planningpoker.com/ realizamos la votación de cada una de las HU de los trés Sprints utilizando la estrategia de serie fibonacci.
 
-![image](https://user-images.githubusercontent.com/98791998/202202231-49126af2-a60e-421d-86e4-4a67ceb7113b.png)
+![image](https://user-images.githubusercontent.com/98791998/202202513-d4dc6a59-318b-4152-9c70-4f54d15e0dcd.png)
 
 ![image](https://user-images.githubusercontent.com/98791998/202200630-f2544309-96ee-475e-a103-a7fab0dec040.png)
 
