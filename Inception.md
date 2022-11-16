@@ -18,9 +18,9 @@ Id | Nombre | Resumen | PHU | Responsable
 
 * Para la realización del planning poker, elegimos la HU-07 - Crear Álbum, ya que al ser una de las HU más completas en cuanto al desarrollo, nos ayuda a estimar las demás HU.
 
-* Se realizó reunión de planning poker grupal, y con ayuda de la herramienta en línea https://play.planningpoker.com/ realizamos la votación de cada una de las HU de los trés Sprints
+* Se realizó reunión de planning poker grupal, y con ayuda de la herramienta en línea https://play.planningpoker.com/ realizamos la votación de cada una de las HU de los trés Sprints utilizando la estrategia de serie fibonacci.
 
-
+![image](https://user-images.githubusercontent.com/98791998/202200630-f2544309-96ee-475e-a103-a7fab0dec040.png)
 
 
 # Retrospectiva
