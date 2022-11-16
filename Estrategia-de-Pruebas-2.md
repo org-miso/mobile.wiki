@@ -53,7 +53,8 @@ https://www.figma.com/file/giGMwqcxqxRjEgRSUCslFR/Aplicaciones-M%C3%B3viles?node
 
 ### 2.1. Objetivos
 
-El enfoque que se dará a las pruebas está centrado en pruebas E2E.
+* El enfoque que se dará a las pruebas está centrado en pruebas E2E.
+* Se realizará un análisis de desempeño, para validar el consumo de recursos de la App desarrollada, y realizar posibles ajustes para mejorarlo
 
 * Enfocarnos en pruebas E2E con la herramienta Espresso
 
@@ -61,14 +62,15 @@ El enfoque que se dará a las pruebas está centrado en pruebas E2E.
 
 Las pruebas se realizaran durante las semana 6 correspondiente al Sprint 2 de desarrollo.
 
-Se estima un total de 30 horas/hombre para la elaboración de las pruebas E2E con Espresso.
+Se estima un total de 30 horas/hombre para la elaboración de las pruebas E2E con Espresso, y realizar el análisis de desempeño
 
 Dato | Valor
 -- | --
 Estrategia de pruebas| 3 horas
 Escenarios de pruebas | 2 horas
 Configuración ambiente para pruebas | 2 horas
-Ejecución de pruebas| 20 horas
+Ejecución de pruebas| 15 horas
+Análisis de desempeño| 5 horas
 Documentación| 3 horas
 
 ## 2.3. Presupuesto de pruebas
@@ -78,13 +80,19 @@ Documentación| 3 horas
 El grupo de pruebas se encuentra conformado por:
 
 * Un ingeniero de pruebas senior, que se encargarán diseñar y ejecutar las pruebas E2E para las HU seleccionadas para el Sprint 2 (10 Horas).
-* Un ingeniero de pruebas senior, que se encargarán diseñar y ejecutar las pruebas E2E para las HU seleccionadas para el Sprint 2 (10 Horas).
+* Un ingeniero de pruebas senior, que se encargarán diseñar y ejecutar las pruebas E2E para las HU seleccionadas para el Sprint 2 y realizar el análisis de desempeño de la APP (10 Horas).
 * Un ingeniero de sistemas senior, que se encargara de ejecutar las pruebas en un dispositivo móvil Android físico(5 Horas).
 * Un ingeniero de sistemas senior, que se encargara de documentar las pruebas realizadas por los dos ingenieros de pruebas(5 Horas).
 
 ## 2.3.2 Recursos Computacionales
 
 Cada ingeniero cuenta con un equipo dedicado para realizar sus respectivas pruebas con unas capacidades apropiadas para ejecutar Android Studio y un emulador, adicionalmente un dispositivo Android físico para realizar las pruebas en dicho dispositivo.
+
+Dispositivo físicos para las pruebas:
+ 
+* Huawei Mate 20 Lite - Android 10,0 (Q),
+* Samsung Galaxy J5 Prime - Android 8,0 (Oreo)
+* Nokia 1.3 - Android 10(Q)
 
 ## 2.3.3 Recursos Computacionales
 
