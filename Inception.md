@@ -14,10 +14,21 @@ Id | Nombre | Resumen | PHU | Responsable
 [HU07](https://github.com/vinilos-miso/mobile/wiki/HU07) | Crear un álbum | Como coleccionista quiero agregar un álbum al listado |5|  [Jhonnathan Albarracin](https://github.com/j-albarracin-uniandes)
 [HU08](https://github.com/vinilos-miso/mobile/wiki/HU08) | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo |5|  [Jhonnathan Albarracin](https://github.com/j-albarracin-uniandes)
 
+# Planning Poker
+
+* Para la realización del planning poker, elegimos la HU-07 - Crear Álbum, ya que al ser una de las HU más completas en cuanto al desarrollo, nos ayuda a estimar las demás HU.
+
+* Se realizó reunión de planning poker grupal, y con ayuda de la herramienta en línea https://play.planningpoker.com/ realizamos la votación de cada una de las HU de los trés Sprints
+
+
+
+
 # Retrospectiva
 
 ![image](https://user-images.githubusercontent.com/3527273/200217152-aa8de8fb-cb1f-41e4-8c48-c38c6330a27c.png)
 
 ![image](https://user-images.githubusercontent.com/3527273/200217203-9dded0d7-ef74-4d3b-b62d-75673a04f066.png)
+
+
 
 
