@@ -20,4 +20,10 @@ Para realizar las micro optimizaciones, se utilizó la herramienta de análisis 
 
 ![image](https://user-images.githubusercontent.com/98791998/201992624-4f15d44a-6c0e-4c61-8a36-000118c985e7.png)
 
+* Se utiliza expresiones lambda para simplificar líneas de código y generar un código más limpio. Se realiza en cada una de las clases del paquete Util y ViewModel
+ 
+![image](https://user-images.githubusercontent.com/98791998/202104378-7778d18d-ea83-49c2-b2cf-6b4a5590ebcd.png)
+
+![image](https://user-images.githubusercontent.com/98791998/202104869-360a6eb2-a6cc-4ff2-9c47-179ee72e8e3b.png)
+
 
