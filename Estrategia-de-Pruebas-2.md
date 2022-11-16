@@ -54,9 +54,8 @@ https://www.figma.com/file/giGMwqcxqxRjEgRSUCslFR/Aplicaciones-M%C3%B3viles?node
 ### 2.1. Objetivos
 
 * El enfoque que se dará a las pruebas está centrado en pruebas E2E.
-* Se realizará un análisis de desempeño, para validar el consumo de recursos de la App desarrollada, y realizar posibles ajustes para mejorarlo
 
-* Enfocarnos en pruebas E2E con la herramienta Espresso
+* Se realizará un análisis de desempeño, para validar el consumo de recursos de la App desarrollada, y realizar posibles ajustes para mejorarlo
 
 ## 2.2. Duración de la iteración de pruebas
 
