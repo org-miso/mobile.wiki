@@ -18,11 +18,11 @@
 #### Sprint 2
 * [Historias de Usuario](https://github.com/org-miso/mobile/wiki/Historias-de-Usuario-Sprint-2)
 * [Actas](https://github.com/org-miso/mobile/wiki/Actas-Sprint-2)
-* [Estrategia de Pruebas](https://github.com/org-miso/mobile/wiki/Estrategia-de-Pruebas-2)
 * [Arquitectura](https://github.com/org-miso/mobile/wiki/Arquitectura-2)
+* [Estrategia de Pruebas](https://github.com/org-miso/mobile/wiki/Estrategia-de-Pruebas-2)
 * [Escenarios de Pruebas](https://github.com/org-miso/mobile/wiki/Escenarios-de-Pruebas-2)
-* [Pruebas de la aplicación](https://github.com/vinilos-miso/mobile/wiki/Sprint-2)
 * [Burndown Chart](https://github.com/org-miso/mobile/wiki/Burndown-chart-sprint-1)
+* [APK de la aplicacion](https://github.com/org-miso/mobile/wiki/APK-de-la-aplicacion)
 * [Micro Optimizaciones](https://github.com/org-miso/mobile/wiki/Micro-Optimizaciones-Sprint-2)
 * [Reporte de Perfilamiento](https://github.com/org-miso/mobile/wiki/Reporte-de-Perfilamiento-Sprint-2)
 * [Reporte de defectos](https://github.com/org-miso/mobile/wiki/Reporte-de-defectos-sprint-2)
