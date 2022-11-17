@@ -2,7 +2,7 @@ Micro Optimizaciones Sprint 2
 
 Para realizar las micro optimizaciones, se utilizó la herramienta de análisis estático de código incorporada en Android Studio.
 
-## Micro optimizaciones a realizar:
+## Micro optimizaciones realizadas:
 
 * Eliminar importaciones no usadas.
 
