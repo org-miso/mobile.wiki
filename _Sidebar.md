@@ -16,7 +16,6 @@
 * [Retrospectiva](https://github.com/org-miso/mobile/wiki/Retrospectiva-Sprint-1)
 
 #### Sprint 2
-* [Entrega](https://github.com/vinilos-miso/mobile/wiki/Sprint-2)
 * [Historias de Usuario](https://github.com/org-miso/mobile/wiki/Historias-de-Usuario-Sprint-2)
 * [Actas](https://github.com/org-miso/mobile/wiki/Actas-Sprint-2)
 * [Estrategia de Pruebas](https://github.com/org-miso/mobile/wiki/Estrategia-de-Pruebas-2)
