@@ -4,4 +4,4 @@ Para realizar las pruebas de perfilamiento, usamos un emulador PIXEL XL API 33, 
 
 En el siguiente enlace presentamos un video de la prueba de perfilamiento realizada.
 
-[Enlace Video Prueba Perfilamiento]()
+[Enlace Video Prueba Perfilamiento](https://1drv.ms/v/s!AgjoTVEhwxqqiMxcXtDIVmiijKXjGQ?e=We6r50)
