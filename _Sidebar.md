@@ -13,7 +13,6 @@
 * [Estrategia de Pruebas](https://github.com/org-miso/mobile/wiki/Estrategia-de-Pruebas)
 * [Arquitectura](https://github.com/org-miso/mobile/files/9948141/Vision.de.arquitectura._Vinilos.pdf)
 * [Escenarios de Pruebas.xlsx](https://github.com/org-miso/mobile/files/9948138/Escenarios.de.Pruebas.xlsx)
-* [Retrospectiva](https://github.com/org-miso/mobile/wiki/Retrospectiva-Sprint-1)
 
 #### Sprint 2
 * [Historias de Usuario](https://github.com/org-miso/mobile/wiki/Historias-de-Usuario-Sprint-2)
@@ -26,6 +25,7 @@
 * [Micro Optimizaciones](https://github.com/org-miso/mobile/wiki/Micro-Optimizaciones-Sprint-2)
 * [Reporte de Perfilamiento](https://github.com/org-miso/mobile/wiki/Reporte-de-Perfilamiento-Sprint-2)
 * [Reporte de defectos](https://github.com/org-miso/mobile/wiki/Reporte-de-defectos-sprint-2)
+* [Retrospectiva Sprint 1](https://github.com/org-miso/mobile/wiki/Retrospectiva-Sprint-1)
 
 #### Sprint 3
 
