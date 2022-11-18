@@ -109,7 +109,7 @@ Se cuenta con 400 USD, distribuidos de la siguiente manera:
 
 * Niveles:
 
-   *  Pruebas de GUI.
+   *  De Sistema: para probar la GUI del sistema.
 
 * Niveles:
 
