@@ -13,6 +13,7 @@ En el siguiente enlace presentamos los video de las pruebas de perfilamiento rea
   * PROCESADOR | Kirin 710Mali G51-MP4
   * RAM 4GB
 
+[Enlace Video Prueba Perfilamiento - Huawei Mate 20 Lite](https://drive.google.com/file/d/10wFmNGtOI7M_hiq5pFWLEdKx8lDPcyS0/view?usp=sharing)
 
 
 
