@@ -113,7 +113,9 @@ Se cuenta con 400 USD, distribuidos de la siguiente manera:
 
 * Niveles:
 
-   *  prueba de GUI, UI, o interfaz de usuario para validar el comportamiento de la interfaz.
+   *  prueba funcionales de GUI, UI, o interfaz de usuario para validar el comportamiento de la interfaz.
+   *  Pruebas no funcionales: Se realizan pruebas de desempeño mediante el perfilamiento de la App con el fin de identificar el consumo de recursos en 
+      los dispositivos mencionados en el reporte de Perfilamiento, incluyendo videos de su ejecución.
 
 
 ## 2.5. Distribución de Esfuerzo:
