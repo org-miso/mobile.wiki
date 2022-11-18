@@ -109,7 +109,7 @@ Se cuenta con 400 USD, distribuidos de la siguiente manera:
 
 * Niveles:
 
-   *  De Sistema: para probar la GUI del sistema.
+   *  De Sistema: para probar la GUI del sistema como un todo. Las funcionalidades a probar son las desarrolladas en el Sprint 1 y Sprint 2 que se mencionan al inicio del documento como funcionalidades core.
 
 * Niveles:
 
