@@ -9,4 +9,11 @@ En el siguiente enlace presentamos los video de las pruebas de perfilamiento rea
 [Enlace Video Prueba Perfilamiento - Emulador](https://1drv.ms/v/s!AgjoTVEhwxqqiMxcXtDIVmiijKXjGQ?e=We6r50)
 
 * Dispositivo Físico Huawei Mate 20 Lite
+  * Android 10.0 (Q)
+  * PROCESADOR | Kirin 710Mali G51-MP4
+  * RAM 4GB
+
+
+
+
 
