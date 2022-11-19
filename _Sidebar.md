@@ -24,6 +24,7 @@
 * [APK de la aplicacion](https://github.com/org-miso/mobile/wiki/APK-de-la-aplicacion)
 * [Micro Optimizaciones](https://github.com/org-miso/mobile/wiki/Micro-Optimizaciones-Sprint-2)
 * [Reporte de Perfilamiento](https://github.com/org-miso/mobile/wiki/Reporte-de-Perfilamiento-Sprint-2)
+* [Reporte Pruebas E2E](https://github.com/org-miso/mobile/wiki/Reporte-de-Pruebas-E2E-con-Espresso)
 * [Reporte de defectos](https://github.com/org-miso/mobile/wiki/Reporte-de-defectos-sprint-2)
 * [Retrospectiva Sprint 1](https://github.com/org-miso/mobile/wiki/Retrospectiva-Sprint-1)
 
