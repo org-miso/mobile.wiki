@@ -1,1 +1,29 @@
-Reporte de Pruebas E2E con Espresso
+## Reporte de Pruebas E2E con Espresso
+
+De acuerdo a la estrategia de pruebas, y los escenarios planteados para las pruebas automatizadas E2E con Espresso , se obtuvieron el siguiente análisis:
+
+* Dispositivos Utilizados
+
+Equipo de computo:
+
+Intel® Core™ i9-12900 Processor 30M Cache, up to 5.10 GHz
+
+RAM 32 GB ADATA 6400MHz
+
+SSD M.2 1Tb
+
+Windows 10 Profesional
+
+
+Dispositivo físico 
+* Huawei Mate 20 Lite - Android 10,0 ( Q),
+* Samsung Galaxy J5 Prime - Android 8,0 (Oreo)
+* Nokia 1.3 - Android 10(Q)
+
+Emulador
+* Pixel XL API 33 - Android 13 (Tiramisu)
+* Pixel XL API 28 - Android 9.0(PIE)
+* Pixel XL API 22 - Android 5.1(Lollipop)
+
+
+
