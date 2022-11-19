@@ -21,7 +21,21 @@ Emulador
 * Pixel XL API 28 - Android 9.0(PIE)
 * Pixel XL API 22 - Android 5.1(Lollipop)
 
-Pruebas Realizadas:
+## Pruebas Realizadas:
+
+Las pruebas E2E automatizadas con Espresso fueron las siguientes:
+
+* Ingresar a la pantalla de Consultar Álbumes
+* Mostrara una lista con los Álbumes
+* Hacer Scroll a la lista de los Álbumes
+* Mostrar la información detallada del primer álbum, y revisar un nombre que no es correcto
+* Mostrar el detalle de un álbum con todos sus campos
+* Ver listado de canciones de un Álbum
+* Ingresar a la pantalla de listar Artistas
+* Ver un listado de Artistas correctamente
+* Hacer Scroll a la lista de Artistas
+
+
 
 ## Análisis y Resultados de las Pruebas:
 
