@@ -49,7 +49,7 @@ https://www.figma.com/file/giGMwqcxqxRjEgRSUCslFR/Aplicaciones-M%C3%B3viles?node
 
 ![image](https://user-images.githubusercontent.com/98791998/201752608-3431db10-5c67-4956-8872-ba3240e75aba.png)
 
-## 2. Contexto de la estrategia de Pruebas:
+## 2. Contexto de la estrategia de Pruebas y análisis de desempeño:
 
 ### 2.1. Objetivos
 
