@@ -34,7 +34,12 @@ Las pruebas E2E automatizadas con Espresso fueron las siguientes:
 * Ingresar a la pantalla de listar Artistas
 * Ver un listado de Artistas correctamente
 * Hacer Scroll a la lista de Artistas
-
+* Mostrar Botón de crear álbum correctamente
+* Diligenciar información en el formulario de crear un Álbum
+* Seleccionar un genero de Álbum en el DropDown
+* Mostrar correctamente el botón de asociar track en el detalle de un álbum
+* Asociar un nuevo track a un álbum, diligenciando cada uno de los campos del formulario.
+* Validar que se creó el track correctamente y se asoció al álbum
 
 
 ## Análisis y Resultados de las Pruebas:
