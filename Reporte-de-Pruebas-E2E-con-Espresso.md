@@ -25,6 +25,6 @@ Pruebas Realizadas:
 
 ## Análisis y Resultados de las Pruebas:
 
-* En la wiki en el enlace [Escenarios de Pruebas](https://github.com/org-miso/mobile/wiki/Escenarios-de-Pruebas-2), se encuentra detallado las historias de usuario probadas, los escenarios planteados y los resultados obtenidos. Adicionalmente se encuentra un video por cada Escenario ejecutado en los diferentes dispositivos físicos y Emuladores planteados en la estrategia.
+* En la wiki en el enlace [Escenarios de Pruebas](https://github.com/org-miso/mobile/wiki/Escenarios-de-Pruebas-2), se encuentra un Excel detallado con las historias de usuario probadas, los escenarios planteados y los resultados obtenidos. Adicionalmente se encuentra un video por cada Escenario ejecutado en los diferentes dispositivos físicos y Emuladores planteados en la estrategia.
 
 
