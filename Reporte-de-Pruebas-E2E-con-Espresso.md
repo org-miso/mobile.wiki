@@ -21,5 +21,7 @@ Emulador
 * Pixel XL API 28 - Android 9.0(PIE)
 * Pixel XL API 22 - Android 5.1(Lollipop)
 
+Pruebas Realizadas:
+
 
 
