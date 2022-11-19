@@ -26,6 +26,139 @@ Descripción | Como coleccionista quiero agregar un álbum al listado
 Puntos de Historia de Usuario asignados a la historia | 5
 Sumatoria de Horas | 11
 
+### Velocidad
+
+La velocidad calculada para el equipo es de 11 Puntos de HU
+
+  | Detalle de Velocidad del Sprint Equipo |   |   |  
+-- | -- | -- | -- | --
+Equipo |   |   |   |  
+Nº Horas por Semana | 10 |   |   |  
+Nº Semanas | 2 |   |   |  
+Nº de Desarrolladores | 4 |   |   |  
+Tareas transversales al proyecto | Reunión de planeación | 2 |   | 4 integrantes x 15 minutos x 2 semanas
+  | Reunión de seguimiento (Lunes , Jueves) | 15 |   | 4 integrantes x 1,875 horas x 2 semanas
+  | Desarrollo | 12 |   | 4 integrantes x 1.5 horas x 2 semanas
+  | Pruebas E2E | 20 |   | 4 integrantes x 2.5 horas x 2 semanas
+Total Horas Asignadas para el Sprint | 31 |   |   |  
+Velocidad del Sprint | 11
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
