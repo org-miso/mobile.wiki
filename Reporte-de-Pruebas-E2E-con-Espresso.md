@@ -6,16 +6,12 @@ De acuerdo a la estrategia de pruebas, y los escenarios planteados para las prue
 
 Equipo de computo:
 
-Intel® Core™ i9-12900 Processor 30M Cache, up to 5.10 GHz
+* Intel® Core™ i9-12900 Processor 30M Cache, up to 5.10 GHz
+* RAM 32 GB ADATA 6400MHz
+* SSD M.2 1Tb
+* Windows 10 Profesional
 
-RAM 32 GB ADATA 6400MHz
-
-SSD M.2 1Tb
-
-Windows 10 Profesional
-
-
-Dispositivo físico 
+Dispositivos Móvil físico 
 * Huawei Mate 20 Lite - Android 10,0 ( Q),
 * Samsung Galaxy J5 Prime - Android 8,0 (Oreo)
 * Nokia 1.3 - Android 10(Q)
