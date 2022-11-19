@@ -8,6 +8,4 @@ Dentro del siguiente Link, se podrá ver un documento Excel junto con los escena
 
 [LINK ESCENARIOS DE PRUEBAS](https://docs.google.com/spreadsheets/d/1olx32SaosuSTtdMFTeC0SjrGvMLx46eC/edit?usp=sharing&ouid=110760697058209200534&rtpof=true&sd=true)
 
-### Análisis de Pruebas E2E con Espresso
-
 
