@@ -26,4 +26,7 @@ Para realizar las micro optimizaciones, se utilizó la herramienta de análisis 
 
 ![image](https://user-images.githubusercontent.com/98791998/202104869-360a6eb2-a6cc-4ff2-9c47-179ee72e8e3b.png)
 
+## Optimización Memoria
 
+
+Se realiza optimización en recursos de memoria disminuyendo el tamaño de las imagenes de la APP; el cambio se evidencia agregando nuevos archivos de configuración los archivos de la carpeta drawable-v24
