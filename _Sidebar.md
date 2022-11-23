@@ -31,5 +31,6 @@
 #### Sprint 3
 * [Historias de Usuario](https://github.com/org-miso/mobile/wiki/Historias-de-Usuario-Sprint-3)
 * [Actas](https://github.com/org-miso/mobile/wiki/Actas-Sprint-3)
+* [Arquitectura](https://github.com/org-miso/mobile/wiki/Arquitectura-3)
 
 --------------
