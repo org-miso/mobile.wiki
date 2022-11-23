@@ -2,6 +2,8 @@
 
 ![image](https://user-images.githubusercontent.com/98791998/203463306-c9393130-f976-48d3-b444-4b362b5e20f3.png)
 
+Para el Sprint 2, se disminuye 1 punto de HU con respecto al Sprint 1, La velocidad del equipo se mantiene con los mismos valores del Sprint anterior.
+
 ### Análisis
 
 * Para este Sprint seleccionamos las HU007, HU008, para un total de 10 puntos de historia.
@@ -10,7 +12,7 @@
 * El día 13/11/2022 no se logró avance en el desarrollo debido a que el equipo se centró en la primera entrega del avance del Sprint.
 * Finalmente en los últimos dos días se finalizó el desarrollo de las dos HU, incluyendo las pruebas con Espresso, análisis de perfilamiento y análisis de consumo de memoria
 
-## Cálculo de velocidad Sprint 1
+## Cálculo de velocidad
 
 Del listado de las Historias de Usuario descritas en el inception, elegimos como historia base: HU-07 - Crear Álbum , ya que al ser una de las HU más completas en cuanto al desarrollo, nos ayuda a estimar las demás HU.
 
