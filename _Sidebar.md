@@ -33,5 +33,6 @@
 * [Actas](https://github.com/org-miso/mobile/wiki/Actas-Sprint-3)
 * [Arquitectura](https://github.com/org-miso/mobile/wiki/Arquitectura-3)
 * [Estrategia de Pruebas](https://github.com/org-miso/mobile/wiki/Estrategia-de-Pruebas-3)
+* [Escenarios de Pruebas](https://github.com/org-miso/mobile/wiki/Escenarios-de-Pruebas-3)
 
 --------------
