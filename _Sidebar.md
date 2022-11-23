@@ -34,5 +34,6 @@
 * [Arquitectura](https://github.com/org-miso/mobile/wiki/Arquitectura-3)
 * [Estrategia de Pruebas](https://github.com/org-miso/mobile/wiki/Estrategia-de-Pruebas-3)
 * [Escenarios de Pruebas](https://github.com/org-miso/mobile/wiki/Escenarios-de-Pruebas-3)
+* [Burndown Chart](https://github.com/org-miso/mobile/wiki/Burndown-chart-sprint-2)
 
 --------------
