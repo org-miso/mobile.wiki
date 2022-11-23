@@ -29,5 +29,6 @@
 * [Retrospectiva Sprint 1](https://github.com/org-miso/mobile/wiki/Retrospectiva-Sprint-1)
 
 #### Sprint 3
+* [Historias de Usuario](https://github.com/org-miso/mobile/wiki/Historias-de-Usuario-Sprint-3)
 
 --------------
