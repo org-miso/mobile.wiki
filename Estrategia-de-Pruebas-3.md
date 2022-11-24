@@ -48,9 +48,7 @@ El modelo GUI se encuentra  en el siguiente enlace público de Figma:
 
 https://www.figma.com/file/giGMwqcxqxRjEgRSUCslFR/Aplicaciones-M%C3%B3viles?node-id=1%3A2
 
-![image](https://user-images.githubusercontent.com/98791998/201752334-ce9b826f-0996-4a43-ad69-fd69ca3058bb.png)
-
-![image](https://user-images.githubusercontent.com/98791998/201752608-3431db10-5c67-4956-8872-ba3240e75aba.png)
+![MOCKUPS SPRINT 3](https://user-images.githubusercontent.com/98791998/203694163-535acb23-dde8-4782-9b11-04206aad283a.png)
 
 ## 2. Contexto de la estrategia de Pruebas y análisis de desempeño:
 
