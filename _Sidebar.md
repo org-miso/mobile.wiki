@@ -37,3 +37,4 @@
 * [Burndown Chart](https://github.com/org-miso/mobile/wiki/Burndown-chart-sprint-2)
 * [APK de la aplicación](https://github.com/org-miso/mobile/wiki/APK-de-la-aplicacion-Sprint-3)
 * [Micro Optimizaciones](https://github.com/org-miso/mobile/wiki/Micro-Optimizaciones-Sprint-3)
+* [Reporte de Perfilamiento](https://github.com/org-miso/mobile/wiki/Reporte-de-Perfilamiento-Sprint-3)
