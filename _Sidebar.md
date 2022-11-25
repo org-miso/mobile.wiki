@@ -39,3 +39,4 @@
 * [Micro Optimizaciones](https://github.com/org-miso/mobile/wiki/Micro-Optimizaciones-Sprint-3)
 * [Reporte de Perfilamiento](https://github.com/org-miso/mobile/wiki/Reporte-de-Perfilamiento-Sprint-3)
 * [Reporte Pruebas E2E](https://github.com/org-miso/mobile/wiki/Reporte-de-Pruebas-E2E-con-Espresso-Sprint-3)
+* [Reporte de defectos](https://github.com/org-miso/mobile/wiki/Reporte-de-defectos-sprint-3)
