@@ -58,11 +58,13 @@ https://www.figma.com/file/giGMwqcxqxRjEgRSUCslFR/Aplicaciones-M%C3%B3viles?node
 
 * Se realizará un análisis de desempeño, para validar el consumo de recursos de la App desarrollada, y realizar posibles ajustes para mejorarlo
 
+* Se realizará un análisis de accesibilidad, se implementará TalkBack para lectura de pantalla y se realizará un análisis estático de código para detectar problemas en cuanto a la accesibilidad.
+
 ## 2.2. Duración de la iteración de pruebas
 
 Las pruebas se realizaran durante las semana 6 correspondiente al Sprint 2 de desarrollo.
 
-Se estima un total de 30 horas/hombre para la elaboración de las pruebas E2E con Espresso, y realizar el análisis de desempeño
+Se estima un total de 37 horas/hombre para la elaboración de las pruebas E2E con Espresso, realizar el análisis de desempeño de la App, y realizar un análisis de accesibilidad
 
 Dato | Valor
 -- | --
@@ -71,6 +73,7 @@ Escenarios de pruebas | 2 horas
 Configuración ambiente para pruebas | 2 horas
 Ejecución de pruebas| 15 horas
 Análisis de desempeño| 5 horas
+Análisis de accesibilidad| 7 horas
 Documentación| 3 horas
 
 ## 2.3. Presupuesto de pruebas
@@ -81,7 +84,7 @@ El grupo de pruebas se encuentra conformado por:
 
 * Un ingeniero de pruebas senior, que se encargarán diseñar y ejecutar las pruebas E2E para las HU seleccionadas para el Sprint 2 (10 Horas).
 * Un ingeniero de pruebas senior, que se encargarán diseñar y ejecutar las pruebas E2E para las HU seleccionadas para el Sprint 2 y realizar el análisis de desempeño de la APP (10 Horas).
-* Un ingeniero de sistemas senior, que se encargara de ejecutar las pruebas en un dispositivo móvil Android físico(5 Horas).
+* Un ingeniero de sistemas senior, que se encargara de ejecutar las pruebas en un dispositivo móvil Android físico, y realizar el análisis de accesibilidad de la App (12 Horas)
 * Un ingeniero de sistemas senior, que se encargara de documentar las pruebas realizadas por los dos ingenieros de pruebas(5 Horas).
 
 ## 2.3.2 Recursos Computacionales
@@ -116,8 +119,9 @@ Se cuenta con 400 USD, distribuidos de la siguiente manera:
 
    *  prueba funcionales de GUI, UI, o interfaz de usuario para validar el comportamiento de la interfaz.
    *  Pruebas no funcionales: Se realizan pruebas de desempeño mediante el perfilamiento de la App con el fin de identificar el consumo de recursos en 
-      los dispositivos mencionados en el reporte de Perfilamiento, incluyendo videos de su ejecución.
-
+      los dispositivos mencionados en el reporte de Perfilamiento, incluyendo videos de su ejecución, adicionalmente se realizan pruebas de accesibilidad 
+      después de implementar Talkback de lectura en pantalla y una análisis estático de código para identificar y corregir problemas de accesibilidad.
+      
 
 ## 2.5. Distribución de Esfuerzo:
 
