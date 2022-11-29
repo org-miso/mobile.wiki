@@ -1,4 +1,4 @@
-# Estrategia de Pruebas Sprint 2
+# Estrategia de Pruebas Sprint 3
 
 ## 1. Aplicación bajo Pruebas:
 
