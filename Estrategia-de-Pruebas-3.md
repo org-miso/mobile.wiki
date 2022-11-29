@@ -82,8 +82,8 @@ Documentación| 3 horas
 
 El grupo de pruebas se encuentra conformado por:
 
-* Un ingeniero de pruebas senior, que se encargarán diseñar y ejecutar las pruebas E2E para las HU seleccionadas para el Sprint 2 (10 Horas).
-* Un ingeniero de pruebas senior, que se encargarán diseñar y ejecutar las pruebas E2E para las HU seleccionadas para el Sprint 2 y realizar el análisis de desempeño de la APP (10 Horas).
+* Un ingeniero de pruebas senior, que se encargarán diseñar y ejecutar las pruebas E2E para las HU seleccionadas para el Sprint 3 (10 Horas).
+* Un ingeniero de pruebas senior, que se encargarán diseñar y ejecutar las pruebas E2E para las HU seleccionadas para el Sprint 3 y realizar el análisis de desempeño de la APP (10 Horas).
 * Un ingeniero de sistemas senior, que se encargara de ejecutar las pruebas en un dispositivo móvil Android físico, y realizar el análisis de accesibilidad de la App (12 Horas)
 * Un ingeniero de sistemas senior, que se encargara de documentar las pruebas realizadas por los dos ingenieros de pruebas(5 Horas).
 
@@ -113,7 +113,7 @@ Se cuenta con 400 USD, distribuidos de la siguiente manera:
 
 * Niveles:
 
-   *  De Sistema: para probar la GUI del sistema como un todo. Las funcionalidades a probar son las desarrolladas en el Sprint 1 y Sprint 2 que se mencionan al inicio del documento como funcionalidades core.
+   *  De Sistema: para probar la GUI del sistema como un todo. Las funcionalidades a probar son las desarrolladas en el Sprint 1, Sprint 2 y Sprint 3 que se mencionan al inicio del documento como funcionalidades core.
 
 * Niveles:
 
