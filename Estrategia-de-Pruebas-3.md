@@ -101,8 +101,8 @@ Dispositivo físicos para las pruebas:
 
 Se cuenta con 400 USD, distribuidos de la siguiente manera:
 
-* 300 USD para contratar las 30 Horas de los ingenieros de pruebas Senior.
-* 100 USD para contratar las 30 Horas de los ingenieros de pruebas Senior.
+* 300 USD para contratar las 20 Horas de los ingenieros de pruebas Senior.
+* 100 USD para contratar las 17 Horas de los ingenieros de sistemas Senior.
 
 
 ## 2.4. TNT (Técnicas, Niveles y Tipos) de pruebas:
