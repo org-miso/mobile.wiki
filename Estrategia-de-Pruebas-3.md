@@ -50,7 +50,7 @@ https://www.figma.com/file/giGMwqcxqxRjEgRSUCslFR/Aplicaciones-M%C3%B3viles?node
 
 ![MOCKUPS SPRINT 3](https://user-images.githubusercontent.com/98791998/203694163-535acb23-dde8-4782-9b11-04206aad283a.png)
 
-## 2. Contexto de la estrategia de Pruebas y análisis de desempeño:
+## 2. Contexto de la estrategia de Pruebas, análisis de desempeño y análisis de accesibilidad:
 
 ### 2.1. Objetivos
 
