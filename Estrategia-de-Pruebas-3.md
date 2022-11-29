@@ -26,7 +26,7 @@ Vinilos
 
 ### 1.5.1 Diagrama de Paquetes:
 
-![Diagrama de Paquetes 2](https://user-images.githubusercontent.com/98791998/201724457-6d7da525-0955-42f0-9bb5-0e5d19c44566.png)
+![Diagrama de Paquetes Sprint 3](https://user-images.githubusercontent.com/98791998/204436374-ac70a328-3771-4be1-b5a8-7b4b413eb3ca.png)
 
 ### 1.5.1 Diagrama de Componentes:
 
@@ -40,7 +40,7 @@ Vinilos
 
 A continuación se presenta el modelo de datos pata las historias de usuario a probar.
 
-![image](https://user-images.githubusercontent.com/98791998/201721409-16631b24-dc91-440d-b330-5917167f86cf.png)
+![image](https://user-images.githubusercontent.com/98791998/204436396-c8e86cd4-352c-40ff-92c8-78f7e8fe3b82.png)
 
 ### 1.8 Modelo GUI:
 
