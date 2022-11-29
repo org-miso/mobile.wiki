@@ -62,7 +62,7 @@ https://www.figma.com/file/giGMwqcxqxRjEgRSUCslFR/Aplicaciones-M%C3%B3viles?node
 
 ## 2.2. Duración de la iteración de pruebas
 
-Las pruebas se realizaran durante las semana 6 correspondiente al Sprint 2 de desarrollo.
+Las pruebas se realizaran durante las semana 8 correspondiente al Sprint 3 de desarrollo.
 
 Se estima un total de 37 horas/hombre para la elaboración de las pruebas E2E con Espresso, realizar el análisis de desempeño de la App, y realizar un análisis de accesibilidad
 
