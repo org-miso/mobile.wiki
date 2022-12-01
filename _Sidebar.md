@@ -41,3 +41,4 @@
 * [Reporte Pruebas E2E](https://github.com/org-miso/mobile/wiki/Reporte-de-Pruebas-E2E-con-Espresso-Sprint-3)
 * [Reporte de defectos](https://github.com/org-miso/mobile/wiki/Reporte-de-defectos-sprint-3)
 * [Retrospectiva Sprint 2](https://github.com/org-miso/mobile/wiki/Retrospectiva-Sprint-2)
+* [Reporte de Accesibilidad](https://github.com/org-miso/mobile/wiki/Reporte-de-Accesibilidad)
