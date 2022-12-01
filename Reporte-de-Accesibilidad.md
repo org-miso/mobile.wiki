@@ -14,4 +14,4 @@ Se realiza un análisis estático de código con LINT con el fin de identificar 
 
 * Se realizó un video de demostración de la APP ejecutándose en un dispositivo físico Huawei Mate 20 Lite.
 
-[Enlace del Video]
+[Enlace del Video](https://drive.google.com/file/d/1zwd5yqpmRlKEmYhkpnX-JKuF3VkdC5HJ/view?usp=sharing)
