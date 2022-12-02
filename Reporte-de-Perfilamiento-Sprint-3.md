@@ -28,7 +28,7 @@ En el siguiente enlace presentamos los video de las pruebas de perfilamiento rea
 
 ### Después de las Micro Optimizaciones
 
-Después de realizar las Micro Optimizaciones sugeridas [Micro Optimizaciones](https://github.com/org-miso/mobile/wiki/Micro-Optimizaciones-Sprint-2), se puede apreciar una ligera mejora en el consumo de CPU en un 2%, y en MEMORIA de 8M.
+Después de realizar las Micro Optimizaciones sugeridas [Micro Optimizaciones](https://github.com/org-miso/mobile/wiki/Micro-Optimizaciones-Sprint-3), se puede apreciar una ligera mejora en el consumo de CPU en un 2%, y en MEMORIA de 8M.
 
 * El consumo de CPU en general al iniciar la APP es de un 1% a 3% cuando se realiza una consulta a la pantalla de listar álbumes, y detalle de un álbum.
 * El consumo de MEMORIA No sobrepasa los 110M, aún cuando se realiza consultas de detalles o lista de artistas. 
