@@ -12,13 +12,13 @@ Para realizar las micro optimizaciones, se utilizó la herramienta de análisis 
 
 ![image](https://user-images.githubusercontent.com/98791998/204970350-fb9f095e-bc03-4d87-b53b-4bf872122366.png)
 
-* Eliminar parentesis innecesarios en llamados de expresiones lambas
+* Eliminar paréntesis innecesarios en llamados de expresiones lambas
 
-![image](https://user-images.githubusercontent.com/98791998/204970537-9692c8f5-7ab6-4ca0-b307-9edf33bc6fe5.png)
+![image](https://user-images.githubusercontent.com/98791998/205360602-df163797-d1d0-4511-abfd-564decfaecb1.png)
 
 * Eliminar parámetros que nunca son usados en los constructores.
 
-![image](https://user-images.githubusercontent.com/98791998/204970574-78e15342-f0ca-4a9a-8592-cb9a61b10373.png)
+![image](https://user-images.githubusercontent.com/98791998/205360740-b5990270-8758-4192-87ce-9430c48eebe6.png)
 
 ## Optimización Memoria
 
