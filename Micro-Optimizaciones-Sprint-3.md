@@ -22,4 +22,6 @@ Para realizar las micro optimizaciones, se utilizó la herramienta de análisis 
 
 ## Optimización Memoria
 
-Se realiza optimización en recursos de memoria disminuyendo el tamaño de las imagenes de la APP; el cambio se evidencia agregando nuevos archivos de configuración los archivos de la carpeta drawable-v24
+* Se realiza optimización en recursos de memoria disminuyendo el tamaño de las imagenes de la APP; el cambio se evidencia agregando nuevos archivos de configuración los archivos de la carpeta drawable-v24
+
+* Para mejorar el consumo de memoria en la App  utilizamos recyclerView, donde lo usamos como una forma de reutilización. 
